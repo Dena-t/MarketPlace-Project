@@ -1,0 +1,19 @@
+{
+  "name": "ilm-project",
+  "version": "1.0.0",
+  "scripts": {
+    "start:client": "cd frontend && npm run dev",
+    "start:server": "cd backend && npm start",
+    "start": "concurrently \"npm run start:client\" \"npm run start:server\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "bootstrap": "^5.3.3",
+    "firebase": "^10.13.1",
+    "react-bootstrap": "^2.10.4",
+    "react-router-dom": "^6.26.1"
+  }
+}

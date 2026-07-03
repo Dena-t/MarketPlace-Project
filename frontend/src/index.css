@@ -1,0 +1,56 @@
+.logout-link {
+  background-color: blue;
+  color: white;
+  border-radius: 20px;
+  padding: 5px;
+}
+
+.logout-link:hover {
+  background-color: rgb(0, 0, 255, 0.5);
+  color: white;
+}
+
+.card-location {
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+#itemDetails {
+  font-size: 1.25rem;
+}
+
+#itemDetails > .btn-primary{
+  font-size: 1.25rem;
+}
+
+#login-image {
+  width: 100%;
+  height: auto;
+  filter: brightness(60%);
+}
+
+.image-container {
+  position: relative;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.message-sent {
+  text-align: right;
+  background-color: #d1ffd1;
+  padding: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+.message-received {
+  text-align: left;
+  background-color: #f0f0f0;
+  padding: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
